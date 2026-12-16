@@ -6,52 +6,28 @@
 </p>
 
 <p align="center"><strong>History, in space and time.</strong></p>
+<p align="center"><a href="https://chronicle-of-earth.github.io/">Visit the preview</a> · <a href="https://chronicle-of-earth.github.io/method/">How the atlas works</a> · <a href="https://chronicle-of-earth.github.io/roadmap/">Roadmap</a></p>
 
-Chronicle of Earth is an evidence-linked historical atlas in development.
-Choose a place and a date, see what changed, and inspect the evidence behind
-every assertion: its sources, its temporal bounds, how far it has been
-verified, and who disagrees.
+## What can a map tell us about a single day?
 
-### Explore
+A border alone cannot tell you who governed a place, who claimed it, or which other governments recognised that claim. **Chronicle of Earth** is a historical atlas being built around those questions. The aim is to let you move through time, zoom from the globe to one place and trace each answer back to its sources.
 
-- **[Website preview](https://chronicle-of-earth.github.io/)**: the record
-  on a turning globe, with evidence bars, verification stages and coverage gaps
-- **[Method](https://chronicle-of-earth.github.io/method/)**: how entities,
-  claims, evidence, time and uncertainty are modelled
-- **[Roadmap](https://chronicle-of-earth.github.io/roadmap/)**: milestones
-  M0–M4 and their exit criteria
-- **[Brand](https://chronicle-of-earth.github.io/brand/)**: the chronicle
-  globe, the brandtype and the usage rules
+### Explore the draft atlas
 
-The preview is unindexed and may change without notice.
+- **[Start with a record](https://chronicle-of-earth.github.io/#record)**. Pick a date in the modern case studies. Compare the evidence behind a record with its progress through human review.
+- **[Look for gaps](https://chronicle-of-earth.github.io/#gaps)**. See which decades and regions the samples reach. An empty decade marks a gap in the collection.
+- **[Compare perspectives](https://chronicle-of-earth.github.io/#perspectives)**. A fictional example shows how control, claims and recognition can differ on the same day.
 
-### Status
+**Preview status** — All historical records are drafts awaiting human review. The modern studies sample 1900–2026. Their locator globes use present-day reference geography. The interactive atlas and earlier map editions are in development.
 
-Early. The data foundation and a local globe experiment exist. The historical
-records are a small set of machine-assisted **drafts**; none has been reviewed
-by a person yet, and no historical borders have been reconstructed. The
-editorial scope is 1900–2026.
+### Inside the project
 
-### Commitments
+| Repository | Role |
+| --- | --- |
+| `chronicle` | Defines how dates, evidence, uncertainty and corrections fit together. Validates and compiles the data. |
+| `atlas-data` | Holds source citations, historical drafts and map data. |
+| `web` | Connects the globe and timeline to records for individual places. |
+| `www` | Builds the public preview and [visual identity](https://chronicle-of-earth.github.io/brand/). |
+| [`chronicle-of-earth.github.io`](https://github.com/chronicle-of-earth/chronicle-of-earth.github.io) | Serves the generated preview files. |
 
-- Evidence before assertion: every record carries sources, a temporal scope
-  and a confidence rationale.
-- Control, claims and recognition kept separate; disagreement preserved, not
-  resolved out of sight.
-- Missing is not absent: coverage gaps are published as gaps.
-- Present-day reference maps are always labelled as such, never passed off as
-  history.
-- No accounts, analytics or advertising on the website.
-
-### Repositories
-
-| Repository | Contents | Visibility |
-| --- | --- | --- |
-| `chronicle` | Data core: schema, temporal semantics, validation, compiler | Private for now |
-| `atlas-data` | Historical records, evidence, reference geography | Private for now |
-| `web` | The globe-to-village atlas application | Private for now |
-| `www` | Website source and brand | Private for now |
-| [`chronicle-of-earth.github.io`](https://github.com/chronicle-of-earth/chronicle-of-earth.github.io) | Generated preview site | Public |
-
-The source repositories stay private until code and data licences are chosen
-and the first records have been reviewed. No licence has been selected yet.
+The source repositories are private while historical review and licensing are open. The [preview](https://chronicle-of-earth.github.io/) is unindexed and requires no account. It has no analytics or advertising.
